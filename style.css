@@ -1,0 +1,15 @@
+.my-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.my-table th, .my-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+.my-table thead {
+  background: #333;
+  color: #fff;
+}
+.my-table tbody tr:nth-child(odd) {
+  background: #f5f5f5;
+}
